@@ -1,5 +1,7 @@
 Changelog
 
+# [3.0.0](https://github.com/haskell-github-trust/megaparsec-utils/compare/2.0.0...3.0.0) (2026-11-28)
+
 # [2.0.0](https://github.com/haskell-github-trust/megaparsec-utils/compare/1.1.4...2.0.0) (2026-10-25)
 
 
